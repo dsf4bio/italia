@@ -357,9 +357,9 @@ footer a{color:#fff}
     <h2 id="law-t">O que mudou, e por que tanta gente ficou sem plano</h2>
     <p class="law-lead">Milhões de brasileiros têm origem italiana. Para a maioria, o caminho do passaporte acabou. Isto é o que diz a lei hoje:</p>
     <div class="timeline">
-      <div class="tl"><time>Mar 2025</time><p>A cidadania por descendência passa a valer só para filhos e netos de italianos que nunca tiveram outra cidadania.</p><small>Decreto-Lei 36/2025, Lei 74/2025</small></div>
-      <div class="tl"><time>2026</time><p>A Corte Constitucional confirma as novas regras. As restrições continuam válidas.</p><small>Sentença 63/2026</small></div>
-      <div class="tl"><time>Jan 2029</time><p>Os pedidos de adultos que vivem no exterior passam para um escritório central em Roma. Até lá, os consulados aceitam poucos pedidos.</p><small>Lei 11/2026</small></div>
+      <div class="tl"><time>Mar 2025</time><p>Quem nasceu fora da Itália e tem outra cidadania só mantém o direito em exceções, como ter pai, mãe, avô ou avó somente italianos.</p><small>Decreto-Lei 36/2025, Lei 74/2025</small></div>
+      <div class="tl"><time>2026</time><p>A Corte Constitucional rejeita as primeiras contestações e leva outra dúvida ao Tribunal de Justiça da UE, ainda sem resposta. As regras continuam em vigor.</p><small>Sentença 63/2026 e Ordinanza 147/2026</small></div>
+      <div class="tl"><time>Jan 2029</time><p>Os pedidos de adultos que vivem no exterior passam para um escritório central em Roma. Até lá, cada consulado tem um limite anual de pedidos.</p><small>Lei 11/2026</small></div>
     </div>
   </div>
 </section>
@@ -367,7 +367,7 @@ footer a{color:#fff}
 <section class="answer" aria-labelledby="resp-t">
   <div class="wrap">
     <h2 id="resp-t">Dá para morar na Itália sem cidadania italiana?</h2>
-    <p>Sim. Um brasileiro pode morar na Itália com um visto de longa duração, por exemplo de estudo, trabalho, nômade digital, renda ou família, e depois pedir o permesso di soggiorno. Cada caminho tem exigências e prazos próprios.</p>
+    <p>Sim. Um brasileiro pode morar na Itália com um visto de longa duração, por exemplo de estudo, trabalho, nômade digital, renda ou família, e depois pedir o permesso di soggiorno. Quem é descendente de italiano e tem cidadania brasileira também pode trabalhar na Itália fora das cotas, se tiver uma oferta de emprego. Cada caminho tem exigências e prazos próprios.</p>
     <div class="guides">
       <a href="/nova-lei-cidadania-italiana/"><b>Nova lei da cidadania italiana</b>Quem ainda tem direito e o que muda em 2029</a>
       <a href="/visto-nomade-digital-italia/"><b>Visto de nômade digital</b>Renda, seguro, experiência e documentos</a>
@@ -622,16 +622,16 @@ footer a{color:#fff}
   // path finder
   var Q=[
     {t:'Seu pai, mãe, avô ou avó tem (ou tinha) apenas a cidadania italiana?',h:'Sem nunca ter tido outra nacionalidade.'},
-    {t:'Você já trabalha remoto e ganha cerca de €28.000 por ano ou mais?',h:'Para empresas ou clientes de fora da Itália.'},
+    {t:'Você já trabalha remoto e ganha cerca de €25.500 por ano ou mais?',h:'Para empresas ou clientes de fora da Itália.'},
     {t:'Você tem diploma superior e trabalha em TI, engenharia, saúde ou finanças?',h:''},
     {t:'Você quer estudar numa universidade italiana?',h:'Graduação ou mestrado. É o caminho mais comum para quem é jovem.'}
   ];
   var R={
-    cid:{t:'Cidadania por descendência',d:'Você pode estar entre as exceções da nova lei. Fale com um advogado especializado e, enquanto isso, tenha um plano B.',r:'Pai, mãe ou avós só italianos',c:'Capítulo 1 e os planos B'},
-    nom:{t:'Visto de nômade digital',d:'Você pode morar na Itália mantendo o seu trabalho remoto, sem entrar nas cotas anuais.',r:'Renda de cerca de €28.000 por ano',c:'Capítulos 2, 5 e 7'},
-    blu:{t:'Carta Azul UE',d:'Para profissionais qualificados com proposta de emprego. Fica fora das cotas e permite trazer a família.',r:'Salário de cerca de €36.300 por ano',c:'Capítulos 2 e 9'},
+    cid:{t:'Cidadania por descendência',d:'Você pode estar entre as exceções da nova lei (há outras além desta). Fale com um advogado especializado e, enquanto isso, tenha um plano B.',r:'Pai, mãe ou avós só italianos',c:'Capítulo 1 e os planos B'},
+    nom:{t:'Visto de nômade digital',d:'Você pode morar na Itália mantendo o seu trabalho remoto, sem entrar nas cotas anuais. Exige alta qualificação e seis meses de experiência.',r:'Renda a partir de cerca de €25.500 por ano (varia por consulado)',c:'Capítulos 2, 5 e 7'},
+    blu:{t:'Carta Azul UE',d:'Para profissionais qualificados com proposta de emprego. Fica fora das cotas e permite trazer a família.',r:'Oferta de 6 meses ou mais, com salário não inferior à média italiana',c:'Capítulos 2 e 9'},
     est:{t:'Estudo com bolsa regional',d:'Você entra legalmente, pode trabalhar meio período e, depois do diploma, converter o visto em trabalho.',r:'€10.179,85 por ano de recursos',c:'Capítulos 4 e 5'},
-    flu:{t:'Trabalho pelo decreto flussi',d:'Uma empresa italiana pede o seu visto nas datas de cota. O desafio é encontrar essa empresa, e o guia mostra como.',r:'Oferta de uma empresa italiana',c:'Capítulos 2, 5 e 9'}
+    flu:{t:'Trabalho pelo decreto flussi',d:'Uma empresa italiana pede o seu visto nas datas de cota. Se você tem cidadania brasileira e descende de italianos, pode ficar fora das cotas. O desafio é encontrar essa empresa, e o guia mostra como.',r:'Oferta de uma empresa italiana',c:'Capítulos 2, 5 e 9'}
   };
   var map=['cid','nom','blu','est'], step=0, hist=[];
   var qcard=document.getElementById('qcard'), pass=document.getElementById('pass'), prog=document.querySelectorAll('#progress i');
