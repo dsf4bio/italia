@@ -2,7 +2,8 @@
 
 Pagina di vendita dell'ebook **Itália Sem Cidadania – Edição 2027** di Fabio Dos Santos (DS service).
 
-- `index.html` – la pagina, un unico file HTML con gli stili inclusi
+- `index.html` – la pagina di vendita, un unico file HTML con gli stili inclusi
+- `nova-lei-cidadania-italiana/`, `visto-nomade-digital-italia/`, `estudar-na-italia/` – guide gratuite con fonti ufficiali (stile in `guia.css`); quando le aggiorni cambia la data nella pagina e in `sitemap.xml`
 - `img/` – copertine, pagine di esempio dell'ebook (`img/pages/`), foto dell'autore, favicon e immagine per i social
 
 ## Sezioni della pagina
